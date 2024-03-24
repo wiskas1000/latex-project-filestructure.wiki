@@ -14,7 +14,7 @@ Over the years, the project owner has used LaTeX to create hundreds of documents
 The start of creating the LaTeX sourcefiles almost always consists of copying an entire folder, copying parts of previously used TeX-code or writing a similar structure from scratch. The aforementioned steps deliver inconsistent code and document structures. 
 This project came to life with the soul intention to ease the setup for future LaTeX projects by automating the boring parts.
 
-### Note on document types
+### Document types
 In the past, the project owner has used LaTeX to create different type of documents:
 + Presentations
 + Reports
