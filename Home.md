@@ -5,9 +5,26 @@ This repository aims to deliver an easy way to start a LaTeX project.
 The current focus is to provide a simple setup with easy deployment on a system.
 * File structure template for a LaTeX project
 * Easy deployment of the file structure
-* Basic version control setup
+* Basic build and version control setup
 
 Note that it is **not** the intention of the project to provide document styling [read: the styling of the output document (pdf)]. 
+
+## Deliverables
+Overall, the deliverables for the project should include
+1. Must: A file structure template 
+2. Must: A way for deployment of this file structure
+3. Should: A way for build-setup
+4. Could: A way for version control setup
+
+For the first releases, the scope will be severely limited. 
+Broadening of scope will happen as the project progresses.
+
+The very first iteration will focus on a project with a report-like deliverable. 
+1. File structure template for a LaTeX project _like a report_.
+2. A way for deployment of this file structure _to a Linux-based system_.
+3. A way for automating build-setup _using a Makefile or latexmk_.
+Compiling will focus on _pdflatex_.
+4. A way for automating a Git-setup for each LaTeX project. 
 
 ## Background
 Over the years, the project owner has used LaTeX to create hundreds of documents.
