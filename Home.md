@@ -18,7 +18,6 @@ Overall, the deliverables for the project should include
 
 For the first releases, the scope will be severely limited. 
 Broadening of scope will happen as the project progresses.
-
 The very first iteration will focus on a project with a report-like deliverable. 
 1. File structure template for a LaTeX project _like a report_.
 2. A way for deployment of this file structure _to a Linux-based system_.
@@ -27,12 +26,12 @@ Compiling will focus on _pdflatex_.
 4. A way for automating a Git-setup for each LaTeX project. 
 
 ## Background
-Over the years, the project owner has used LaTeX to create hundreds of documents.
-The start of creating the LaTeX sourcefiles almost always consists of copying an entire folder, copying parts of previously used TeX-code or writing a similar structure from scratch. The aforementioned steps deliver inconsistent code and document structures. 
-This project came to life with the soul intention to ease the setup for future LaTeX projects by automating the boring parts.
+Over the years, the project owner used LaTeX to create hundreds of documents.
+The start of creating the LaTeX sourcefiles almost always consisted of copying an entire folder, copying parts of previously used TeX-code or writing a similar structure from scratch. The aforementioned steps deliver inconsistent code and document structures. 
+This project came to life with the sole intention to ease the setup for future LaTeX projects by automating the boring parts.
 
 ### Document types
-In the past, the project owner has used LaTeX to create different type of documents:
+In the past, the project owner used LaTeX to create different type of documents:
 + Presentations
 + Reports
 + Letters
@@ -46,4 +45,4 @@ In the past, the project owner has used LaTeX to create different type of docume
 + School test solutions with reponse models 
 + Articles
 
-The project owner understands that document-types can have a different sourcecode-complexity and might also need a different project structure and deployment structure. This could be tackled in a later stage.
+The project owner understands that document-types can have a different sourcecode-complexity and might also need a different project structure and deployment structure. This could be tackled in a later stage by broadening the scope. While developing the project files, the issue of scope-broadening needs to be considered.
