@@ -1,4 +1,5 @@
-Welcome to the latex-project-filestructure wiki!
+Welcome to the wiki!
+
 This repository aims to deliver an easy way to start a LaTeX project. 
 
 # Main objectives
