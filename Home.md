@@ -52,4 +52,4 @@ The project owner understands that document-types can have a different sourcecod
 The main project organisation (release schedule, development) is described on [Project organisation](https://github.com/wiskas1000/latex-project-filestructure/wiki/Project-organisation).
 
 ## Development team
-Help is always welcome! See the project organisation page for information on development.
+Help is always welcome! See [project organisation](https://github.com/wiskas1000/latex-project-filestructure/wiki/Project-organisation#how-to-help) for information on development.
