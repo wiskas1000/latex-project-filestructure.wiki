@@ -47,3 +47,9 @@ In the past, the project owner used LaTeX to create different type of documents:
 + Articles
 
 The project owner understands that document-types can have a different sourcecode-complexity and might also need a different project structure and deployment structure. This could be tackled in a later stage by broadening the scope. While developing the project files, the issue of scope-broadening needs to be considered.
+
+# Project organisation
+The main project organisation (release schedule, development) is described on [Project organisation](https://github.com/wiskas1000/latex-project-filestructure/wiki/Project-organisation).
+
+## Development team
+Help is always welcome! See the project organisation page for information on development.
