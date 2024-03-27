@@ -12,4 +12,10 @@ Products from the backlog will be chosen and scheduled to fit the release of a i
 The [LaTeX filestructure task board](https://github.com/users/wiskas1000/projects/1/views/1) is a development planning project.
 This board will focus on the day-to-day tasks for development. 
 
+# Development team
+Help is always welcome!
 
+## How to help?
+Think and brainstorm on [LaTeX filestructure releases](https://github.com/users/wiskas1000/projects/2/views/1).
+
+Co-develop by voluteering on a issue listed on [LaTeX filestructure task board](https://github.com/users/wiskas1000/projects/1/views/1).
